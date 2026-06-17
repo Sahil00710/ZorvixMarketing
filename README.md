@@ -252,7 +252,7 @@ This project uses Next.js, so you need Node.js installed.
 
 ## 👨‍💻 Developed By
 
-Made with ❤️ by **Arkyadeep Pal**, **Soumyakanta Mitra** and **Anshu Ram**, powered by **Antigravity AI**.
+Made with ❤️ by **Sahil Talsaniya**, powered by **Antigravity AI**.
 
 ## 📄 License
 
